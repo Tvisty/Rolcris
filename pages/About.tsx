@@ -191,7 +191,7 @@ const About: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
             {[
               { city: 'Satu Mare', addr: 'Bulevardul Lucian Blaga 347A, 440108 Satu Mare', tel: '0740 513 713', color: 'gold' },
-              { city: 'Seini', addr: 'Piața Unirii 2', tel: '0745 042 593', color: 'gray' },
+              { city: 'Seini', addr: 'Piața Unirii 2', tel: '0751 410 808', color: 'gray' },
               { city: 'Tășnad', addr: 'Str. N. Bălcescu 19', tel: '0745 568 886', color: 'gray' },
               { city: 'Marghita', addr: 'Str. 1 Decembrie 1918 Nr. 25', tel: '0774 955 698', color: 'gray' },
               { city: 'Baia Mare', addr: 'Bulevardul Regele Mihai I Nr. 60, Baia Mare', tel: '0757 769 878', color: 'gray' },

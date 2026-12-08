@@ -55,7 +55,7 @@ const Contact: React.FC = () => {
     { 
       city: 'Seini', 
       addr: 'Piața Unirii 2', 
-      tel: '0745 123 456', 
+      tel: '0751 410 808', 
       mapQuery: 'Piața+Unirii+2,+Seini' 
     },
     { 

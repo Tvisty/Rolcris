@@ -19,10 +19,11 @@ const WEBSITE_KNOWLEDGE_BASE = `
 - Filozofie: Transparență totală, calitate garantată, nu vindem doar mașini, ci siguranță.
 
 --- LOCAȚII ȘI CONTACT ---
-1. Satu Mare: Bulevardul Lucian Blaga 347A, 440108 Satu Mare.
-2. Seini: Piața Unirii 2, Jud. Maramureș.
-3. Tășnad: Str. N. Bălcescu 19, Jud. Satu Mare.
-4. Marghita: Str. 1 Decembrie 1918 Nr. 25, Jud. Bihor.
+1. Satu Mare: Bulevardul Lucian Blaga 347A, 440108 Satu Mare (Tel: 0740 513 713).
+2. Seini: Piața Unirii 2, Jud. Maramureș (Tel: 0751 410 808).
+3. Tășnad: Str. N. Bălcescu 19, Jud. Satu Mare (Tel: 0745 568 886).
+4. Marghita: Str. 1 Decembrie 1918 Nr. 25, Jud. Bihor (Tel: 0774 955 698).
+5. Baia Mare: Bulevardul Regele Mihai I Nr. 60, Jud. Maramureș (Tel: 0757 769 878).
 - Telefon General: 0740 513 713 (Răspundem și pe WhatsApp).
 - Email: autoparcrolcris@gmail.com
 - Program: Luni - Vineri (09:00 - 18:00), Sâmbătă (09:00 - 14:00), Duminică (Închis).

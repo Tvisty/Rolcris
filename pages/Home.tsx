@@ -274,9 +274,9 @@ const Home: React.FC = () => {
               },
               {
                 city: 'Seini',
-                phoneDisplay: '0745 042 593',
-                phoneTel: '0745042593',
-                whatsapp: 'https://wa.me/40745042593',
+                phoneDisplay: '0751 410 808',
+                phoneTel: '0751410808',
+                whatsapp: 'https://wa.me/40751410808',
                 gmaps: 'https://www.google.com/maps?q=Piața+Unirii+2,+Seini',
                 waze: 'https://waze.com/ul?q=Piata%20Unirii%202%20Seini&navigate=yes'
               },
