@@ -3,3 +3,5 @@ Allow: /
 
 User-agent: Googlebot-Favicon
 Allow: /
+
+Sitemap: https://www.autoparcrolcris.ro/sitemap.xml

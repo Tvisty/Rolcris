@@ -233,7 +233,10 @@ const Home: React.FC = () => {
         <div className="max-w-7xl mx-auto">
           <div className="flex justify-between items-end mb-10 md:mb-12">
             <div>
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-gray-900 dark:text-white mb-2">Oferte Speciale</h2>
+              <span className="text-xs sm:text-sm uppercase tracking-widest text-gold-500 font-bold block mb-1.5">
+                Autoparc RolCris • Mașini Rulate cu Garanție &amp; Finanțare
+              </span>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-gray-900 dark:text-white mb-2">Oferte Speciale Auto Rulate</h1>
               <div className="h-1 w-24 bg-gold-500 rounded-full" />
             </div>
             <Link to="/inventory" className="hidden md:flex items-center gap-2 text-gold-500 hover:text-gray-900 dark:hover:text-white transition-colors font-semibold">

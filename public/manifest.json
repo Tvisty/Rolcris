@@ -1,7 +1,7 @@
 
 {
   "short_name": "RolCris",
-  "name": "Autoparc RolCris | Lux & Performanță",
+  "name": "Autoparc RolCris | Mașini rulate premium verificate",
   "icons": [
     {
       "src": "/favicon-192x192.png",
@@ -21,6 +21,6 @@
   "display": "standalone",
   "scope": "/",
   "theme_color": "#C5A059",
-  "description": "Autoparc RolCris - Dealer auto rulate de lux și performanță în Satu Mare și Marghita. Garanție 12 luni, finanțare rapidă avans 0%, buy-back.",
+  "description": "Autoparc RolCris - Mașini rulate premium verificate în Satu Mare, Baia Mare, Seini, Tășnad și Marghita. Garanție 12 luni, finanțare rapidă avans 0%, buy-back.",
   "gcm_sender_id": "103953800507"
 }

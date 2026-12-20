@@ -32,6 +32,64 @@ const CarDetail: React.FC = () => {
     window.scrollTo(0, 0);
   }, [id]);
 
+  // Inject dynamic Vehicle/Product Schema.org JSON-LD for rich search results (price, specs)
+  useEffect(() => {
+    if (!car) return;
+    const scriptId = 'car-detail-jsonld';
+    let scriptEl = document.getElementById(scriptId) as HTMLScriptElement | null;
+    if (!scriptEl) {
+      scriptEl = document.createElement('script');
+      scriptEl.id = scriptId;
+      scriptEl.type = 'application/ld+json';
+      document.head.appendChild(scriptEl);
+    }
+
+    const isMoto = car.vehicleType === 'Motocicletă';
+    const cleanedDescription = (car.description || '').replace(
+      /garan[tț]ie\s+12\s+luni\s+inclus[aă]\s+pentru\s+motor\s+[sș]i\s+cutia\s+de\s+viteze/gi,
+      'Garanție 12 luni pentru motor și cutia de viteze'
+    );
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': ['Product', isMoto ? 'Motorcycle' : 'Car'],
+      name: `${car.make} ${car.model} (${car.year})`,
+      description: cleanedDescription || `${car.make} ${car.model}, an ${car.year}, ${car.mileage} km, disponibil la Autoparc RolCris cu garanție 12 luni pentru motor și cutia de viteze.`,
+      image: car.images && car.images.length > 0 ? car.images : ['https://www.autoparcrolcris.ro/favicon-512x512.png'],
+      brand: {
+        '@type': 'Brand',
+        name: car.make
+      },
+      model: car.model,
+      vehicleModelDate: String(car.year),
+      mileageFromOdometer: {
+        '@type': 'QuantitativeValue',
+        value: Number(car.mileage) || 0,
+        unitCode: 'KMT'
+      },
+      fuelType: car.fuel,
+      vehicleTransmission: car.transmission,
+      color: car.color,
+      offers: {
+        '@type': 'Offer',
+        url: `https://www.autoparcrolcris.ro/#/${isMoto ? 'moto-inventory' : 'inventory'}/${car.id}`,
+        priceCurrency: 'EUR',
+        price: Number(car.price) || 0,
+        itemCondition: 'https://schema.org/UsedCondition',
+        availability: 'https://schema.org/InStock',
+        seller: {
+          '@type': 'AutoDealer',
+          name: 'Autoparc RolCris'
+        }
+      }
+    };
+
+    scriptEl.textContent = JSON.stringify(jsonLd);
+    return () => {
+      const existing = document.getElementById(scriptId);
+      if (existing) existing.remove();
+    };
+  }, [car]);
+
   // Lock body scroll when gallery is open
   useEffect(() => {
     if (isGalleryOpen) {
@@ -349,7 +407,9 @@ const CarDetail: React.FC = () => {
           {/* Description - DESKTOP ONLY (Hidden on Mobile) */}
           <div className="hidden lg:block glass-panel p-8 rounded-2xl mt-8 bg-white dark:bg-[#121212]/50 border border-gray-200 dark:border-white/10">
             <h3 className="text-xl font-display font-bold text-gray-900 dark:text-white mb-4">Descriere</h3>
-            <p className="text-gray-600 dark:text-gray-300 leading-relaxed whitespace-pre-line">{car.description}</p>
+            <p className="text-gray-600 dark:text-gray-300 leading-relaxed whitespace-pre-line">
+              {(car.description || '').replace(/garan[tț]ie\s+12\s+luni\s+inclus[aă]\s+pentru\s+motor\s+[sș]i\s+cutia\s+de\s+viteze/gi, 'Garanție 12 luni pentru motor și cutia de viteze')}
+            </p>
           </div>
         </div>
 
@@ -459,7 +519,9 @@ const CarDetail: React.FC = () => {
             {/* Description - MOBILE ONLY (Hidden on Desktop) */}
             <div className="block lg:hidden glass-panel p-6 rounded-2xl bg-white dark:bg-[#121212]/50 border border-gray-200 dark:border-white/10">
               <h3 className="text-xl font-display font-bold text-gray-900 dark:text-white mb-4">Descriere</h3>
-              <p className="text-gray-600 dark:text-gray-300 leading-relaxed whitespace-pre-line">{car.description}</p>
+              <p className="text-gray-600 dark:text-gray-300 leading-relaxed whitespace-pre-line">
+                {(car.description || '').replace(/garan[tț]ie\s+12\s+luni\s+inclus[aă]\s+pentru\s+motor\s+[sș]i\s+cutia\s+de\s+viteze/gi, 'Garanție 12 luni pentru motor și cutia de viteze')}
+              </p>
             </div>
 
           </div>

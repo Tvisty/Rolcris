@@ -15,6 +15,20 @@ const RouteChangeListener = () => {
       sessionStorage.removeItem('motoInventoryFilters');
     }
 
+    // Keep canonical URL updated cleanly (without query parameters)
+    const canonicalUrl =
+      location.pathname === '/'
+        ? 'https://www.autoparcrolcris.ro/'
+        : `https://www.autoparcrolcris.ro/#${location.pathname}`;
+    const canonicalEl = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (canonicalEl) {
+      canonicalEl.href = canonicalUrl;
+    }
+    const ogUrlEl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (ogUrlEl) {
+      ogUrlEl.content = canonicalUrl;
+    }
+
     // Track SPA route navigation in Google Analytics if user consented
     if (
       typeof window !== 'undefined' &&

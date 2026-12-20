@@ -364,7 +364,7 @@ const Admin: React.FC = () => {
       vin: '',
       images: [],
       description: `✅ Garanție și Încredere
-🛡️ Garanție 12 luni inclusă pentru motor și cutia de viteze.
+🛡️ Garanție 12 luni pentru motor și cutia de viteze.
 🧾 Factură fiscală pentru fiecare achiziție.
 🛣️ Kilometraj garantat și verificabil (fără surprize neplăcute!).
 

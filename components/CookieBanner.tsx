@@ -176,21 +176,21 @@ const CookieBanner: React.FC = () => {
               <button
                 type="button"
                 onClick={handleAcceptAll}
-                className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-black text-xs sm:text-sm font-bold shadow-lg shadow-gold-500/20 transition-all"
+                className="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-black text-xs sm:text-sm font-bold shadow-lg shadow-gold-500/20 transition-all whitespace-nowrap"
               >
                 Acceptă toate
               </button>
               <button
                 type="button"
                 onClick={handleRejectOptional}
-                className="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/15 text-gray-900 dark:text-white text-xs sm:text-sm font-semibold transition-all"
+                className="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-black text-xs sm:text-sm font-bold shadow-lg shadow-gold-500/20 transition-all whitespace-nowrap"
               >
                 Doar necesare
               </button>
               <button
                 type="button"
                 onClick={() => setShowCustomize(true)}
-                className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-gray-300 dark:border-white/15 text-gray-700 dark:text-gray-200 hover:border-gold-500 hover:text-gold-500 text-xs sm:text-sm font-semibold transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-gray-300 dark:border-white/15 text-gray-700 dark:text-gray-200 hover:border-gold-500 hover:text-gold-500 text-xs sm:text-sm font-semibold transition-all whitespace-nowrap"
               >
                 <Settings size={15} />
                 Personalizează
@@ -281,7 +281,7 @@ const CookieBanner: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleRejectOptional}
-                  className="px-4 py-2 rounded-xl bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/15 text-gray-900 dark:text-white text-xs sm:text-sm font-semibold transition-all"
+                  className="px-5 py-2 rounded-xl bg-gold-500 hover:bg-gold-600 text-black text-xs sm:text-sm font-bold shadow-md transition-all"
                 >
                   Refuză opționale
                 </button>

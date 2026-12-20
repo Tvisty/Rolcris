@@ -53,7 +53,7 @@ const Footer: React.FC = () => {
             </div>
 
             <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
-              Lider în vânzări auto premium și de lux. Oferim transparență, garanție și servicii de finanțare personalizate pentru mașina visurilor tale.
+              Mașini rulate premium verificate. Oferim transparență, garanție 12 luni și servicii de finanțare personalizate pentru mașina visurilor tale.
             </p>
             <div className="flex gap-4">
               {socialLinks.map(({ icon: Icon, href }, i) => (
@@ -67,6 +67,21 @@ const Footer: React.FC = () => {
                   <Icon size={18} />
                 </a>
               ))}
+            </div>
+
+            <div className="mt-6 pt-5 border-t border-gray-200 dark:border-white/5 space-y-1.5 text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p>
+                <span className="text-gray-900 dark:text-gray-200 font-semibold">Denumire:</span> ROL CRIS AUTO SRL
+              </p>
+              <p>
+                <span className="text-gray-900 dark:text-gray-200 font-semibold">CUI:</span> RO17623860
+              </p>
+              <p>
+                <span className="text-gray-900 dark:text-gray-200 font-semibold">Registrul Comerțului:</span> J30/667/2005 (EUID: ROONRC.J2005000667303)
+              </p>
+              <p>
+                <span className="text-gray-900 dark:text-gray-200 font-semibold">Sediu:</span> Bulevardul Lucian Blaga 347A, 440108 Satu Mare, Jud. Satu Mare
+              </p>
             </div>
           </div>
 
@@ -146,16 +161,27 @@ const Footer: React.FC = () => {
         {/* ANPC & ODR Banners */}
         <div className="flex flex-col items-center gap-4 mb-8 border-t border-gray-200 dark:border-white/5 pt-8">
            <div className="flex flex-wrap justify-center gap-6">
-              <a href="https://anpc.ro/" target="_blank" rel="noreferrer" className="hover:scale-105 transition-transform duration-300">
+              <a href="https://www.anpc.ro/" target="_blank" rel="noopener noreferrer" className="hover:scale-105 transition-transform duration-300">
                  <img src="https://i.imgur.com/7OLGTtV.png" alt="ANPC" width="200" height="48" loading="lazy" className="h-10 md:h-12 w-auto object-contain" />
               </a>
-              <a href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noreferrer" className="hover:scale-105 transition-transform duration-300">
+              <a href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noopener noreferrer" className="hover:scale-105 transition-transform duration-300">
                  <img src="https://i.imgur.com/iBPA8jN.png" alt="ANPC SAL" width="200" height="48" loading="lazy" className="h-10 md:h-12 w-auto object-contain" />
               </a>
-              <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noreferrer" className="hover:scale-105 transition-transform duration-300">
+              <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer" className="hover:scale-105 transition-transform duration-300">
                  <img src="https://i.imgur.com/h9PQuSA.png" alt="Solutionarea Online a Litigiilor" width="200" height="48" loading="lazy" className="h-10 md:h-12 w-auto object-contain" />
               </a>
            </div>
+           <p className="text-xs text-gray-600 dark:text-gray-400 text-center">
+              Protecția Consumatorilor – A.N.P.C.:{' '}
+              <a
+                href="https://www.anpc.ro"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`font-semibold hover:underline ${seasonalTheme === 'valentine' ? 'text-pink-500' : 'text-gold-500'}`}
+              >
+                www.anpc.ro
+              </a>
+           </p>
         </div>
 
         <div className="border-t border-gray-200 dark:border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
